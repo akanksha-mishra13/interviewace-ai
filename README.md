@@ -6,7 +6,6 @@
 
 Practice role-based interviews, receive AI-generated feedback, improve your communication skills, and track your interview performance—all in one platform.
 
-
 🌐 **Live Demo:** https://interviewace-ai-gold.vercel.app
 
 </div>
