@@ -12,7 +12,6 @@ Practice role-based interviews, receive AI-generated feedback, improve your comm
 
 ---
 
-
 ## 📖 About the Project
 
 InterviewAce AI is a full-stack web application designed to help students and job seekers prepare for technical and HR interviews through realistic mock interview sessions.
